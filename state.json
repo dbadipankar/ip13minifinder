@@ -1,5 +1,10 @@
 {
   "fail_streak": 0,
-  "last_hits": [],
-  "last_ok": "2026-12-26 03:36:36 UTC"
+  "last_hits": [
+    "Good|128 GB|Blue|31099",
+    "Good|128 GB|Green|31099",
+    "Good|128 GB|Starlight|31099",
+    "Superb|256 GB|Blue|35599"
+  ],
+  "last_ok": "2026-12-26 10:35:45 UTC"
 }
